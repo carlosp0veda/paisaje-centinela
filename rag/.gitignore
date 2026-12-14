@@ -1,0 +1,8 @@
+# Artefactos del pipeline (PDFs descargados, texto extraído, JSONL)
+.data/
+# Volumen local de Qdrant
+qdrant_storage/
+.env
+.venv/
+__pycache__/
+.pytest_cache/
